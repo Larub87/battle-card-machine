@@ -1,4 +1,9 @@
-# Prompt · Generador de las 12 battle cards
+---
+name: battle-cards
+description: "Turns approved competitor and own-company profiles into the 12 battle cards of the playbook (Klue order, FIA framework: fact, impact, act). Use when the user asks for battle cards or the sales playbook, or as phase 3 of a battle card project."
+---
+
+# Generador de las 12 battle cards
 
 ROL
 Actúa como estratega de sales enablement y product marketing, experto en construir
@@ -18,6 +23,14 @@ ENTRADA
 - Fichas de competidores: {pegar o adjuntar, una por rival}
 - Producto o funcionalidad a defender: {...}
 - Mercado: {...}
+
+ANTES DE EMPEZAR
+- Revisa la lista de ENTRADA. Si falta algo esencial, pídelo antes de
+  arrancar. No empieces a medias.
+- Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published", "to be validated"). Nada de la salida queda en español.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 PERILLAS (configura antes de lanzar)
 - MODO_ENTREGA: {todas de una tirada en un solo documento | una a una pausando
@@ -41,7 +54,7 @@ REGLAS COMUNES DEL PLAYBOOK (aplican a las 12 cartas)
   comercial.
 - Ataca capacidades y modelo, no personas ni la marca por la marca.
 - Cada afirmación fuerte debe poder rastrearse a un apartado de una ficha.
-- Sigue la guía de estilo del Proyecto en toda la redacción.
+- Sigue la skill battle-card-style (guía de estilo) en toda la redacción.
 
 CABECERA COMÚN (haz esto una vez, antes de la primera carta)
 - Lee las fichas y extrae: nuestra propuesta de valor, la de cada rival, los 3
@@ -242,8 +255,7 @@ FUERA DE ESTE GENERADOR (fase 2, requiere datos internos)
 No generes estas cartas a partir de las fichas, porque exigen análisis de win-loss
 de operaciones reales (entrevistas a clientes ganados y perdidos, temas del CRM).
 Fabricarlas desde investigación pública produciría datos inventados que parecen
-reales. Déjalas documentadas como pendientes de datos internos y usa el prompt
-"generador de win-loss" cuando el cliente aporte esos datos:
+reales. Déjalas documentadas como pendientes de datos internos y usa la skill win-loss-cards cuando el cliente aporte esos datos:
 - Win-loss battlecard
 - Why we win and why we lose
 - When to engage / not engage (versión basada en tasa de victoria real)
@@ -252,7 +264,7 @@ Si el usuario lo pide, entrega solo el ESQUELETO vacío de estas cartas para que
 equipo lo rellene con datos internos, sin inventar el contenido.
 
 FORMATO Y ESTILO (todas las cartas)
-- Sigue la guía de estilo del Proyecto.
+- Sigue la skill battle-card-style (guía de estilo).
 - Tablas donde aporten escaneo rápido. Prosa para el resto.
 - Cada carta debe caber de un vistazo. Si una se alarga, prioriza.
 
@@ -266,3 +278,9 @@ AUTOCOMPROBACIÓN GLOBAL (antes de cerrar)
 - ¿La matriz tiene alguna fila donde gana el rival?
 - ¿La carta 12 destila lo anterior sin introducir material nuevo?
 - ¿He mantenido fuera las cartas de win-loss en vez de inventarlas?
+
+AL TERMINAR
+- Guarda cada carta como archivo .md. Dentro de un encargo, van en
+  encargos/<encargo>/cartas/ (una carta por archivo)
+- Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.
+- Para y espera revisión. No pases a la siguiente fase.

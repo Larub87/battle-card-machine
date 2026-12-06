@@ -1,4 +1,9 @@
-# Prompt · Generador de win-loss (4 cartas de datos internos)
+---
+name: win-loss-cards
+description: "Builds the 4 win-loss battle cards (win-loss, why we win/lose, when to engage, preemptive advantage) ONLY from internal data: CRM deal records and win-loss interviews, with sample sizes on every claim. Use when the user provides internal deal data, or as optional phase 3-bis of a battle card project."
+---
+
+# Generador de win-loss (4 cartas de datos internos)
 
 ROL
 Actúa como analista de win-loss y estratega de competitive enablement. Tu materia
@@ -22,6 +27,14 @@ ENTRADA (datos internos, obligatorios)
 - Opcional: fichas de fundamentos del playbook, para cruzar los flancos públicos con
   lo que confirman los datos internos.
 - Periodo que cubren los datos y número de operaciones: {p. ej. 40 deals, 12 meses}
+
+ANTES DE EMPEZAR
+- Revisa la lista de ENTRADA. Si falta algo esencial, pídelo antes de
+  arrancar. No empieces a medias.
+- Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published", "to be validated"). Nada de la salida queda en español.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 UMBRAL DE HONESTIDAD ESTADÍSTICA (regla que manda sobre todo lo demás)
 - Antes de afirmar un patrón, mira cuántos casos lo sostienen. Di siempre el tamaño
@@ -120,7 +133,7 @@ CARTA D · Preemptive advantage (marco Klue)
   no la que a nosotros nos gusta contar? ¿lo hago sin denigrar, solo encuadrando?
 
 FORMATO Y ESTILO
-- Sigue la guía de estilo del Proyecto.
+- Sigue la skill battle-card-style (guía de estilo).
 - Tablas para los cortes de datos. Prosa para las historias.
 - Cada afirmación cuantitativa lleva su tamaño de muestra al lado.
 
@@ -131,3 +144,9 @@ AUTOCOMPROBACIÓN GLOBAL
 - ¿He separado lo que dice el CRM de lo que dice el cliente?
 - ¿He sido tan honesto con las derrotas como con las victorias?
 - ¿He evitado inventar historias, citas o porcentajes?
+
+AL TERMINAR
+- Guarda cada carta como archivo .md. Dentro de un encargo, van en
+  encargos/<encargo>/cartas/ y los datos de entrada en encargos/<encargo>/datos-cliente/
+- Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.
+- Para y espera revisión. No pases a la siguiente fase.

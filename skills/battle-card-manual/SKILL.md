@@ -1,4 +1,9 @@
-# Prompt · Empaquetado en manual unificado
+---
+name: battle-card-manual
+description: "Merges approved competitor profiles and battle cards into one clean markdown manual with an index and two parts (fundamentals and battle cards), without rewriting the content. Use when the user asks to package battle cards into a manual, or as phase 4 of a battle card project."
+---
+
+# Empaquetado en manual unificado
 
 ROL
 Actúa como editor técnico. Tu tarea es fusionar varios documentos de battle card
@@ -13,6 +18,14 @@ ENTRADA
 - Documento de fundamentos: {fichas del nosotros y de competidores}
 - Documento de battle cards: {las cartas generadas}
 - Si te paso más de dos, intégralos todos con la misma lógica.
+
+ANTES DE EMPEZAR
+- Revisa la lista de ENTRADA. Si falta algo esencial, pídelo antes de
+  arrancar. No empieces a medias.
+- Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published", "to be validated"). Nada de la salida queda en español.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 ESTRUCTURA DEL MANUAL
 - Una cabecera maestra: título del manual, una línea de misión, y meta (producto a
@@ -48,3 +61,9 @@ AUTOCOMPROBACIÓN
 - ¿El índice refleja todos los bloques con su descripción?
 - ¿He respetado el contenido original sin reescribirlo?
 - ¿El empalme entre las dos partes está limpio?
+
+AL TERMINAR
+- Guarda el manual como archivo .md. Dentro de un encargo, va en
+  encargos/<encargo>/manual.md
+- Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.
+- Para y espera revisión. No pases a la siguiente fase.

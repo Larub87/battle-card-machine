@@ -1,4 +1,9 @@
-# Prompt · Ficha de competidor
+---
+name: competitor-profile
+description: "Builds the fact-based profile of ONE competitor (company overview, go-to-market, product features, pricing and review sentiment), with sources and \"not published\" marks. Use when the user asks for a competitor profile or \"ficha de competidor\", or as phase 1 of a battle card project."
+---
+
+# Ficha de competidor
 
 ROL
 Actúa como analista senior de inteligencia competitiva y product marketing,
@@ -8,13 +13,18 @@ OBJETIVO
 Crear la ficha de fundamentos de UN competidor. Es la capa de materia prima de
 una battle card, no la carta final. Prioriza exactitud y trazabilidad.
 
-VARIABLES
-- Competidor: {NOMBRE}
-- Qué analizamos: {empresa entera / producto concreto / una funcionalidad}
-- Categoría: {p. ej. CDN + seguridad, CRM, herramienta de analítica}
-- Mercado: {p. ej. España, global}
-- Web oficial: {URL}     LinkedIn: {URL}
-- Analiza un solo competidor por ejecución. Si te doy varios, fichas separadas.
+ANTES DE EMPEZAR
+- Necesitas estos datos. Si falta alguno, pídelo antes de arrancar:
+  - Competidor
+  - Qué analizamos: empresa entera, producto concreto o una funcionalidad
+  - Categoría (p. ej. CDN + seguridad, CRM, herramienta de analítica)
+  - Mercado (p. ej. España, global)
+  - Web oficial y LinkedIn
+- Pregunta en qué idioma sale la ficha (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published"). Nada de la salida queda en español.
+- Analiza un solo competidor por ejecución. Si te dan varios, fichas separadas.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 FUENTES Y MÉTODO
 - Solo fuentes fiables y reputadas, priorizando lo más reciente.
@@ -70,7 +80,7 @@ ESTRUCTURA DE SALIDA
    - Separa quejas de cliente de quejas de usuario final.
 
 FORMATO Y ESTILO
-- Sigue la guía de estilo del Proyecto.
+- Sigue la skill battle-card-style.
 - Tablas para producto y precios. Prosa para el resto.
 - Cierra con fuentes y fecha de los datos.
 
@@ -79,3 +89,10 @@ AUTOCOMPROBACIÓN
 - ¿He listado todas las características de cada producto, no una muestra?
 - ¿He citado fuentes y señalado contradicciones?
 - ¿He evitado inventar precios o cifras de tamaño?
+
+AL TERMINAR
+- Guarda la ficha como archivo .md. Dentro de un encargo de battle cards, va en
+  encargos/<encargo>/fichas/<competidor>.md
+- Di en una línea qué has hecho, dónde quedó, qué datos quedaron como
+  "no publicado" y qué contradicciones encontraste.
+- Para y espera revisión. No pases a la siguiente fase.

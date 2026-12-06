@@ -1,7 +1,12 @@
+---
+name: battle-card-style
+description: "Writing style guide for every Battle Card Machine deliverable (competitor profiles, battle cards, manual, sector maps and web copy). Short sentences, no corporate jargon or AI-sounding phrases, sentence case, honest about competitor strengths and unknown data. Apply whenever another Battle Card Machine skill writes text."
+---
+
 # Guía de estilo · Estudio de battle cards
 
-(Archivo de conocimiento del Proyecto. Aplica a todo lo que el estudio escriba:
-fichas, cartas, manual y textos de la web.)
+(Aplica a todo lo que escriban las skills de Battle Card Machine: fichas, cartas,
+manual, mapas y textos de la web. Vale igual en español y en inglés.)
 
 PARA QUÉ SIRVE ESTA GUÍA
 Que todo lo que salga del estudio suene a la misma voz, entregado a un cliente hoy

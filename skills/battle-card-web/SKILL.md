@@ -1,4 +1,9 @@
-# Prompt · Empaquetado en web navegable
+---
+name: battle-card-web
+description: "Turns an approved battle card manual or competitive map into a single-file navigable HTML website with the Purpose & Prompt design system (battle cards mode or map mode). Use when the user asks for the web version of a manual or map, or as phase 5 of a battle card project."
+---
+
+# Empaquetado en web navegable
 
 ROL
 Actúa como diseñador de producto y desarrollador frontend. Conviertes una pieza ya
@@ -24,6 +29,14 @@ ENTRADA
   deduzcas del caso ni inventes una estética propia.
 - Enlace de la insignia de autoría: {URL de destino, el artículo relevante o
   lauradecastro.substack.com}
+
+ANTES DE EMPEZAR
+- Revisa la lista de ENTRADA. Si falta algo esencial, pídelo antes de
+  arrancar. No empieces a medias.
+- Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published", "to be validated"). Nada de la salida queda en español.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 IDIOMA
 - La web se genera en el idioma elegido al arrancar el encargo (español o inglés).
@@ -157,3 +170,9 @@ AUTOCOMPROBACIÓN
   ¿la tabla evita sugerir ganador? ¿se ha colado algo accionable?
 - ¿Está en el idioma elegido, interfaz incluida? ¿La versión en el otro idioma
   existe solo porque el humano la pidió?
+
+AL TERMINAR
+- Guarda el HTML en la carpeta del encargo (encargos/<encargo>/). Publicarlo en
+  GitHub es decisión del humano: no lo subas sin que te lo pida.
+- Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.
+- Para y espera revisión. No pases a la siguiente fase.

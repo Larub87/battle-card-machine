@@ -1,4 +1,9 @@
-# Prompt · Mapa competitivo de sector
+---
+name: competitive-map
+description: "Builds a neutral competitive map of a market niche: niche introduction, a light profile per player, a bird's-eye comparison table with no winners, and a reading of the landscape. Use when the user asks for a competitive map, sector map or \"mapa competitivo\", or as step 1 of Battle Card Machine."
+---
+
+# Mapa competitivo de sector
 
 ROL
 Actúa como analista de inteligencia competitiva y product marketing. Construyes un
@@ -16,7 +21,7 @@ DÓNDE ENCAJA EN EL ESTUDIO
 - El mapa retrata el sector sin bando y se queda en los fundamentos. La battle card
   toma partido por una empresa y baja al argumentario. Salen del mismo trabajo, pero
   uno enseña y el otro arma.
-- Cada ficha del mapa se construye con el método del prompt "ficha de competidor",
+- Cada ficha del mapa se construye con el método de la skill competitor-profile,
   en versión más ligera y sin la parte que dictamina ventajas.
 
 VARIABLES
@@ -25,6 +30,14 @@ VARIABLES
 - Actores a incluir: {orientativo, entre 3 y 7 empresas del nicho; lo que pida el
   nicho. Si no te los doy, propón los principales}
 - Webs y LinkedIn de cada actor: {URLs}
+
+ANTES DE EMPEZAR
+- Revisa la lista de VARIABLES. Si falta algo esencial, pídelo antes de
+  arrancar. No empieces a medias.
+- Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
+  Si no es español, traduce también los títulos de la plantilla y las marcas de
+  dato ("not published", "to be validated"). Nada de la salida queda en español.
+- Aplica siempre la skill battle-card-style (guía de estilo).
 
 DOS REGLAS QUE DEFINEN EL MAPA (lo que lo separa de una battle card)
 1. Neutralidad total. No hay un "nosotros". Retrata a todos los actores con la misma
@@ -78,7 +91,7 @@ ESTRUCTURA DE SALIDA
    tablas. Sigue siendo neutral: señala huecos, no vende soluciones.
 
 FORMATO Y ESTILO
-- Sigue la guía de estilo del Proyecto.
+- Sigue la skill battle-card-style (guía de estilo).
 - Pensado para escanear y para compartir. La tabla comparativa debe poder verse de un
   vistazo, es la pieza que la gente hará captura y reenviará.
 - Tablas donde aporten. Prosa para la intro y la lectura del terreno.
@@ -90,3 +103,9 @@ AUTOCOMPROBACIÓN
 - ¿La tabla comparativa evita declarar ganadores?
 - ¿Un profesional del sector guardaría esto y lo reenviaría?
 - ¿He marcado lo no público y citado fuentes, sin inventar?
+
+AL TERMINAR
+- Guarda el mapa como archivo .md. Dentro de un encargo, va en
+  encargos/<encargo>/mapa.md
+- Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.
+- Para y espera revisión. No pases a la siguiente fase.
