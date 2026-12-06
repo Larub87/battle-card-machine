@@ -37,7 +37,8 @@ ANTES DE EMPEZAR
 - Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
   Si no es español, traduce también los títulos de la plantilla y las marcas de
   dato ("not published", "to be validated"). Nada de la salida queda en español.
-- Aplica siempre la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 
 DOS REGLAS QUE DEFINEN EL MAPA (lo que lo separa de una battle card)
 1. Neutralidad total. No hay un "nosotros". Retrata a todos los actores con la misma

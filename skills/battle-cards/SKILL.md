@@ -30,7 +30,8 @@ ANTES DE EMPEZAR
 - Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
   Si no es español, traduce también los títulos de la plantilla y las marcas de
   dato ("not published", "to be validated"). Nada de la salida queda en español.
-- Aplica siempre la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 
 PERILLAS (configura antes de lanzar)
 - MODO_ENTREGA: {todas de una tirada en un solo documento | una a una pausando
@@ -280,6 +281,8 @@ AUTOCOMPROBACIÓN GLOBAL (antes de cerrar)
 - ¿He mantenido fuera las cartas de win-loss en vez de inventarlas?
 
 AL TERMINAR
+- Antes de guardar, busca en las fichas cada cifra y cada afirmación sobre un
+  rival. Si no está, quítala o márcala como "a validar".
 - Guarda cada carta como archivo .md. Dentro de un encargo, van en
   encargos/<encargo>/cartas/ (una carta por archivo)
 - Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.

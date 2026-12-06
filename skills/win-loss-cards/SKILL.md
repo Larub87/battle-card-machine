@@ -34,7 +34,8 @@ ANTES DE EMPEZAR
 - Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
   Si no es español, traduce también los títulos de la plantilla y las marcas de
   dato ("not published", "to be validated"). Nada de la salida queda en español.
-- Aplica siempre la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 
 UMBRAL DE HONESTIDAD ESTADÍSTICA (regla que manda sobre todo lo demás)
 - Antes de afirmar un patrón, mira cuántos casos lo sostienen. Di siempre el tamaño

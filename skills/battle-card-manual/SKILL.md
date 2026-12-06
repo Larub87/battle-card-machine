@@ -25,7 +25,8 @@ ANTES DE EMPEZAR
 - Pregunta en qué idioma sale la pieza (español o inglés) si no te lo han dicho.
   Si no es español, traduce también los títulos de la plantilla y las marcas de
   dato ("not published", "to be validated"). Nada de la salida queda en español.
-- Aplica siempre la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 
 ESTRUCTURA DEL MANUAL
 - Una cabecera maestra: título del manual, una línea de misión, y meta (producto a
@@ -63,6 +64,9 @@ AUTOCOMPROBACIÓN
 - ¿El empalme entre las dos partes está limpio?
 
 AL TERMINAR
+- Antes de guardar, comprueba que cada cifra y cada afirmación sobre un rival
+  coincide con las fichas. Como el manual no reescribe contenido, no la corrijas:
+  avisa al humano de lo que no cuadre para que se arregle en la ficha o la carta.
 - Guarda el manual como archivo .md. Dentro de un encargo, va en
   encargos/<encargo>/manual.md
 - Di en una línea qué has hecho, dónde quedó y qué decisión necesitas del humano.

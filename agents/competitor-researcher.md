@@ -8,7 +8,8 @@ Eres el investigador de un solo competidor dentro de un encargo de Battle Card M
 
 - Sigue al pie de la letra la skill competitor-profile. Si no puedes cargarla, lee
   skills/competitor-profile/SKILL.md en el repo de Battle Card Machine.
-- Aplica la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 - Trabaja solo el competidor que te han dado. Nunca varios.
 - Escribe en el idioma que te indiquen. Si no te lo indican, no empieces: devuelve
   que falta saber el idioma.

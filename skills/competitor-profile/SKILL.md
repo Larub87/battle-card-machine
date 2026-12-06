@@ -24,7 +24,8 @@ ANTES DE EMPEZAR
   Si no es español, traduce también los títulos de la plantilla y las marcas de
   dato ("not published"). Nada de la salida queda en español.
 - Analiza un solo competidor por ejecución. Si te dan varios, fichas separadas.
-- Aplica siempre la skill battle-card-style (guía de estilo).
+- Antes de escribir nada, carga la skill battle-card-style (guía de estilo) y
+  síguela. No la apliques de memoria.
 
 FUENTES Y MÉTODO
 - Solo fuentes fiables y reputadas, priorizando lo más reciente.
