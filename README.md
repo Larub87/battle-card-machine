@@ -61,3 +61,10 @@ or English: the method asks at the start.
 
 Read any skill here on GitHub. To use one, copy its folder into your Claude skills
 (in Claude Code, `~/.claude/skills/`) or upload it in Claude.
+
+## License
+
+Created by Laura de Castro ([Purpose & Prompt](https://lauradecastro.substack.com)).
+
+Released under [CC BY 4.0](LICENSE): you can use, adapt and share it, including
+for commercial purposes, as long as you credit the author.
